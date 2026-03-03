@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plano de Ação G30 - Prime</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; background-color: #0f172a; color: #f8fafc; }
+        .action-card { background: #1e293b; border: 1px solid #334155; border-radius: 1rem; transition: all 0.2s; }
+        .action-card:hover { border-color: #f97316; box-shadow: 0 10px 25px -5px rgba(249, 115, 22, 0.2); }
+        .checkbox-custom { 
+            width: 24px; 
+            height: 24px; 
+            border-radius: 6px; 
+            border: 2px solid #475569; 
+            appearance: none;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        .checkbox-custom:checked {
+            background-color: #f97316;
+            border-color: #f97316;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='white'%3E%3Cpath d='M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z'/%3E%3C/svg%3E");
+        }
+        .g30-gradient {
+            background: linear-gradient(135deg, #f97316 0%, #ea580c 100%);
+        }
+        .status-done { color: #10b981; font-weight: bold; font-size: 0.75rem; border: 1px solid #10b98133; padding: 2px 8px; border-radius: 4px; }
+        .alert-orange { background: rgba(249, 115, 22, 0.1); border: 1px solid rgba(249, 115, 22, 0.3); }
+    </style>
+</head>
+<body class="p-4 md:p-10 max-w-5xl mx-auto">
+
+    <!-- Header -->
+    <header class="mb-10 border-b border-slate-700 pb-8">
+        <div class="flex flex-col md:flex-row justify-between items-start md:items-end gap-4">
+            <div>
+                <div class="inline-block px-3 py-1 g30-gradient text-white text-xs font-black rounded mb-2 tracking-widest uppercase">
+                    Acompanhamento Mensal
+                </div>
+                <h1 class="text-4xl font-black text-white italic tracking-tighter">PRIME <span class="text-orange-500 font-light">| Cynthia Bueno</span></h1>
+            </div>
+        </div>
+    </header>
+
+    <!-- ALERTA DE MOVIMENTO -->
+    <div class="mb-10 p-6 alert-orange rounded-2xl flex items-start gap-4">
+        <div class="p-3 g30-gradient rounded-xl text-white">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path></svg>
+        </div>
+        <div>
+            <h3 class="font-black text-orange-500 text-lg uppercase">Diagnóstico: Baixo Movimento</h3>
+            <p class="text-slate-300">Chuvas e período pós-Carnaval impactaram o fluxo. Fevereiro fechou com 3 vendas. <strong>Foco total em reativação ativa e marketing agora.</strong></p>
+        </div>
+    </div>
+
+    <!-- O QUE JÁ FOI FEITO -->
+    <section class="mb-12">
+        <h2 class="text-xl font-black text-white mb-6 flex items-center gap-3">
+            <span class="w-1.5 h-8 bg-slate-700 rounded-full"></span>
+            O que já foi feito (Concluído)
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+            <div class="action-card p-4 flex items-center justify-between opacity-80">
+                <span class="text-slate-300 text-sm">Reunião de Boas-Vindas concluída</span>
+                <span class="status-done uppercase">OK</span>
+            </div>
+            <div class="action-card p-4 flex items-center justify-between opacity-80">
+                <span class="text-slate-300 text-sm">PPL (Plano de Performance) concluído</span>
+                <span class="status-done uppercase">OK</span>
+            </div>
+            <div class="action-card p-4 flex items-center justify-between opacity-80">
+                <span class="text-slate-300 text-sm">Análise de Instagram e Tráfego Pago</span>
+                <span class="status-done uppercase">OK</span>
+            </div>
+            <div class="action-card p-4 flex items-center justify-between opacity-80">
+                <div class="flex flex-col">
+                    <span class="text-slate-300 text-sm">Agendado reunião com a equipe sobre a plataforma, acessos e uso do Gideão (IA)</span>
+                    <span class="text-[10px] text-orange-400 font-bold uppercase mt-1">Reagendado 2 vezes</span>
+                </div>
+                <span class="status-done uppercase">OK</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRÓXIMOS PASSOS -->
+    <section>
+        <h2 class="text-xl font-black text-white mb-6 flex items-center gap-3">
+            <span class="w-1.5 h-8 g30-gradient rounded-full"></span>
+            Próximos Passos (Ação Urgente)
+        </h2>
+        <div class="space-y-4">
+            
+            <!-- Tarefa 1 -->
+            <div class="action-card p-6 border-l-4 border-orange-600">
+                <div class="flex justify-between items-start mb-4">
+                    <div class="flex items-center gap-4">
+                        <div class="w-10 h-10 g30-gradient text-white rounded-lg flex items-center justify-center font-black text-lg">01</div>
+                        <h4 class="font-bold text-xl text-white">Reativação: Método MAPA</h4>
+                    </div>
+                    <span class="text-[10px] font-black text-white g30-gradient px-2 py-1 rounded tracking-widest uppercase">Urgente</span>
+                </div>
+                <div class="ml-14 space-y-2">
+                    <p class="text-slate-300 italic">"Ligar para clientes inativos para entender o momento de compra e trazê-los para a loja (Foco em recuperar o mês)."</p>
+                </div>
+            </div>
+
+            <!-- Tarefa 2 -->
+            <div class="action-card p-6 border-l-4 border-orange-600">
+                <div class="flex justify-between items-start mb-4">
+                    <div class="flex items-center gap-4">
+                        <div class="w-10 h-10 g30-gradient text-white rounded-lg flex items-center justify-center font-black text-lg">02</div>
+                        <h4 class="font-bold text-xl text-white">Treinamento G30 & Gideão</h4>
+                    </div>
+                    <span class="text-[10px] font-black text-orange-500 bg-orange-500/10 px-2 py-1 rounded tracking-widest uppercase border border-orange-500/20">Equipe</span>
+                </div>
+                <div class="ml-14 text-slate-300">
+                    <p>Agendar reunião de reapresentação da plataforma para os vendedores. Objetivo: sanar dúvidas e iniciar o uso diário da IA Gideão.</p>
+                    <p class="text-orange-500 font-bold mt-2 tracking-wide text-sm">Agendado: 04/03 às 11h</p>
+                </div>
+            </div>
+
+            <!-- Tarefa 3 -->
+            <div class="action-card p-6 border-l-4 border-orange-600">
+                <div class="flex justify-between items-start mb-4">
+                    <div class="flex items-center gap-4">
+                        <div class="w-10 h-10 g30-gradient text-white rounded-lg flex items-center justify-center font-black text-lg">03</div>
+                        <h4 class="font-bold text-xl text-white">Planilha & Métricas Jan/Fev</h4>
+                    </div>
+                    <span class="text-[10px] font-black text-orange-500 bg-orange-500/10 px-2 py-1 rounded tracking-widest uppercase border border-orange-500/20">Métricas</span>
+                </div>
+                <div class="ml-14 text-slate-300">
+                    <p>Cynthia enviará os dados de fechamento (leads e vendas) de Janeiro e Fevereiro para análise estratégica do G30.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Estratégia de Score (Mantida) -->
+    <section class="mt-12 bg-slate-800/50 p-6 rounded-2xl border border-slate-700">
+        <h3 class="text-orange-500 font-black uppercase text-sm mb-4">Acompanhamento Score Baixo (Fidelização)</h3>
+        <p class="text-sm text-slate-400 leading-relaxed">
+            Continuar o acolhimento de clientes negativados com dicas quinzenais de aumento de pontuação. 
+            O objetivo é garantir que a <strong>Prime</strong> seja a primeira opção quando o crédito for liberado.
+        </p>
+    </section>
+
+    <footer class="mt-16 text-center text-slate-500 text-xs tracking-widest uppercase pb-10">
+        Dashboard Estratégico G30 • <span class="text-orange-500 font-black">Prime</span>
+    </footer>
+
+</body>
+</html>
